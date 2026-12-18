@@ -396,16 +396,6 @@ Ranking prático para uso com **ESP32 + Bluepad32** neste projeto (mini-sumô), 
 - [ ] Fixar o pacote do Bluepad32 em uma versão exata
 - [ ] Medir a latência real no robô
 
-## Código dos Dúnedain
-
-> *O que a patrulha promete antes de partir.*
-
-1. **Vigie antes de agir.** Todo teste começa com o robô suspenso.
-2. **Fale pouco, entregue muito.** Código simples, claro e sem números soltos.
-3. **Mantenha os portões fechados.** Na dúvida, o robô freia.
-4. **Não deixe ninguém para trás.** O que muda no código muda também neste README.
-5. **Tenha sempre um plano reserva.** Controle reserva pareado e firmware gravado antes da luta.
-
 ## Contribuindo
 
 > *Todo bom conselho precisa de muitas vozes.*
