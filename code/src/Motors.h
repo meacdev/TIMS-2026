@@ -2,7 +2,7 @@
 
 #include <Arduino.h>
 
-#include "Config.h"
+#include "config.h"
 
 #if defined(BOARD_DRV8833)
 #include <Cdrv8833.h>
