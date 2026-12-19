@@ -1,0 +1,42 @@
+// Pinagem TB6612FNG -> ESP32
+
+
+LED VERDE = 25;
+LED VERMELHO = 26;
+
+
+BUZZER = 14;
+
+
+PWMA = 23;
+AIN1 = 19;
+AIN2 = 18;
+
+
+PWMB = 22;
+BIN1 = 21;
+BIN2 = 4;
+
+
+STBY = 5;
+
+// Pinagem DVR8833 -> ESP32
+
+
+LED VERDE = 18;
+LED VERMELHO = 19;
+
+
+BUZZER = 4
+
+
+IN1 = 25;
+IN2 = 26;
+
+
+IN3 = 27;
+IN4 = 14;
+
+
+EEPP = 33;
+ULT = 32;
